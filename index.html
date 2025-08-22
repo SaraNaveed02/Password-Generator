@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="cotainer">
+        <h1 id="password">Password Here</h1>
+        <div class="options">
+            <input type="checkbox" id="uppercase" onchange="generatePassword()" />
+            <label for="uppercase">UpperCase</label>
+           
+            <input type="checkbox" id="lowercase" onchange="generatePassword()" />
+            <label for="lowercase">Lowercase</label>
+         <input type="checkbox" id="numbers" onchange="generatePassword()" />
+            <label for="numbers">Number</label>
+         <input type="checkbox" id="Special-characters" onchange="generatePassword()" />
+            <label for="Special-characters">Special-characters</label>
+        </div>
+        <div class="password-box" id="passwordBox">
+<div class="note">✔ Tick options above to generate a password </div>
+        </div>
+    </div>
+    <script src="passwordgernate.js"></script>
+</body>
+
+</html>
